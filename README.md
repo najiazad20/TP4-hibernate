@@ -1,0 +1,29 @@
+# TP4 :  Hibernate
+## Exécution du Projet :
+<img width="1356" height="852" alt="Capture d&#39;écran 2026-03-10 002620" src="https://github.com/user-attachments/assets/986323d8-19fd-41af-b8fc-6479b52fe6ae" />
+<img width="705" height="672" alt="Capture d&#39;écran 2026-03-10 002641" src="https://github.com/user-attachments/assets/a9702fe9-19b0-40ce-a228-1e56f8e686b7" />
+<img width="537" height="755" alt="Capture d&#39;écran 2026-03-10 002658" src="https://github.com/user-attachments/assets/1ba174a5-9d33-400c-81e7-27f2cce90e66" />
+<img width="558" height="783" alt="Capture d&#39;écran 2026-03-10 002711" src="https://github.com/user-attachments/assets/e55ee271-a08c-4205-952e-ad07d37d7c88" />
+<img width="641" height="783" alt="Capture d&#39;écran 2026-03-10 002725" src="https://github.com/user-attachments/assets/d0676781-8e9d-45b3-9a22-7e94f564dee5" />
+<img width="589" height="787" alt="Capture d&#39;écran 2026-03-10 002736" src="https://github.com/user-attachments/assets/440a13c2-63ac-43c8-9359-115caec53cd6" />
+<img width="688" height="766" alt="Capture d&#39;écran 2026-03-10 002833" src="https://github.com/user-attachments/assets/3f8cd6d0-1ae9-4895-ba63-9fa586ab1bd6" />
+<img width="596" height="775" alt="Capture d&#39;écran 2026-03-10 002844" src="https://github.com/user-attachments/assets/21b63fa7-dac8-4011-af43-db489363e972" />
+<img width="587" height="773" alt="Capture d&#39;écran 2026-03-10 002901" src="https://github.com/user-attachments/assets/752f5802-d521-4171-8a78-f5fafc10d451" />
+<img width="667" height="807" alt="Capture d&#39;écran 2026-03-10 002914" src="https://github.com/user-attachments/assets/3f15d3e0-ae52-4bb7-bba4-b14b72cbcbdc" />
+<img width="522" height="776" alt="Capture d&#39;écran 2026-03-10 002936" src="https://github.com/user-attachments/assets/4ff5bab6-3ec2-49fd-ba62-99e0067a61ba" />
+<img width="601" height="796" alt="Capture d&#39;écran 2026-03-10 002948" src="https://github.com/user-attachments/assets/c37ad84c-7f8e-4ac8-a09c-5b6898418afe" />
+<img width="600" height="768" alt="Capture d&#39;écran 2026-03-10 002958" src="https://github.com/user-attachments/assets/17f796fb-1d0e-43b0-ab04-5b3754dbbbc6" />
+<img width="437" height="770" alt="Capture d&#39;écran 2026-03-10 003010" src="https://github.com/user-attachments/assets/99049cd5-27a1-4a43-9f60-5be8e3989fd8" />
+<img width="645" height="715" alt="Capture d&#39;écran 2026-03-10 003023" src="https://github.com/user-attachments/assets/cc71de51-f69c-44f2-a630-bf0136b5e39c" />
+<img width="653" height="740" alt="Capture d&#39;écran 2026-03-10 003035" src="https://github.com/user-attachments/assets/a8492f04-b55b-4346-b38a-5bd7508cacc8" />
+<img width="634" height="815" alt="Capture d&#39;écran 2026-03-10 003050" src="https://github.com/user-attachments/assets/ce696a33-eb4c-49cc-abbb-35a905c5672a" />
+<img width="594" height="766" alt="Capture d&#39;écran 2026-03-10 003100" src="https://github.com/user-attachments/assets/fd8b683b-baa3-4f40-b0eb-7a8703f09472" />
+<img width="594" height="766" alt="Capture d&#39;écran 2026-03-10 003100" src="https://github.com/user-attachments/assets/31eb02c2-178b-4198-a46e-45b8ac552cd4" />
+<img width="754" height="810" alt="Capture d&#39;écran 2026-03-10 003113" src="https://github.com/user-attachments/assets/e5e4a2f6-9535-4458-ba58-ea4da125358b" />
+<img width="635" height="751" alt="Capture d&#39;écran 2026-03-10 003126" src="https://github.com/user-attachments/assets/251e9f41-faa6-4c46-a69d-220c293be5b8" />
+<img width="655" height="775" alt="Capture d&#39;écran 2026-03-10 003150" src="https://github.com/user-attachments/assets/7945c3b6-2f9a-454f-8fd8-0899eba7845a" />
+<img width="620" height="741" alt="Capture d&#39;écran 2026-03-10 003202" src="https://github.com/user-attachments/assets/15d04172-e187-4a47-aae2-7a6bb5b8823b" />
+<img width="620" height="763" alt="Capture d&#39;écran 2026-03-10 003213" src="https://github.com/user-attachments/assets/c8fcba90-3de9-4167-bafe-56d1246994c3" />
+<img width="626" height="750" alt="Capture d&#39;écran 2026-03-10 003225" src="https://github.com/user-attachments/assets/2a65d3d1-6027-4a77-837b-2c4c4df2ad4a" />
+<img width="637" height="744" alt="Capture d&#39;écran 2026-03-10 003235" src="https://github.com/user-attachments/assets/6556c3bb-158a-4d7e-95b4-c814225fc9ce" />
+<img width="620" height="778" alt="Capture d&#39;écran 2026-03-10 003247" src="https://github.com/user-attachments/assets/2f1a20c2-db2c-4c3b-8552-ba9d5eb832e3" />
